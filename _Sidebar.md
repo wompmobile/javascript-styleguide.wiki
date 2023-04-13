@@ -8,7 +8,7 @@
 1. [[Strings]]
 1. [[Functions]]
 1. [Arrow Functions](Arrow-Functions)
-1. [Classes & Constructors](#classes--constructors)
+1. [Classes & Constructors](Classes-&-Constructors)
 1. [Modules](#modules)
 1. [Iterators and Generators](#iterators-and-generators)
 1. [Properties](#properties)
