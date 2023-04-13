@@ -1,14 +1,16 @@
+# Types
+
 ## Primitives
 
 When you access a primitive type you work directly on its value.
 
-    - `string`
-    - `number`
-    - `boolean`
-    - `null`
-    - `undefined`
-    - `symbol`
-    - `bigint`
+* `string`
+* `number`
+* `boolean`
+* `null`
+* `undefined`
+* `symbol`
+* `bigint`
 
     <br />
 
@@ -24,11 +26,12 @@ When you access a primitive type you work directly on its value.
     - Symbols and BigInts cannot be faithfully polyfilled, so they should not be used when targeting browsers/environments that don’t support them natively.
 
 ## Complex
+
 When you access a complex type you work on a reference to its value.
 
-    - `object`
-    - `array`
-    - `function`
+* `object`
+* `array`
+* `function`
 
     <br />
 
@@ -40,5 +43,3 @@ When you access a complex type you work on a reference to its value.
 
     console.log(foo[0], bar[0]); // => 9, 9
     ```
-
-**[⬆ back to top](#table-of-contents)**
