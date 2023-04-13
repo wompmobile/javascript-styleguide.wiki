@@ -1,4 +1,4 @@
-## Primitives
+## [1.1] Primitives
 
 When you access a primitive type you work directly on its value.
 
