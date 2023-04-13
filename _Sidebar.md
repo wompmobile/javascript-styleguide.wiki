@@ -4,7 +4,7 @@
 1. [[References]]
 1. [[Objects]]
 1. [[Arrays]]
-1. [Destructuring](#destructuring)
+1. [[Destructuring]]
 1. [Strings](#strings)
 1. [Functions](#functions)
 1. [Arrow Functions](#arrow-functions)
