@@ -11,9 +11,9 @@
 1. [Classes & Constructors](Classes-&-Constructors)
 1. [[Modules]]
 1. [Iterators and Generators](Iterators-and-Generators)
-1. [Properties](#properties)
-1. [Variables](#variables)
-1. [Hoisting](#hoisting)
+1. [[Properties]]
+1. [[Variables]]
+1. [[Hoisting]]
 1. [Comparison Operators & Equality](#comparison-operators--equality)
 1. [Blocks](#blocks)
 1. [Control Statements](#control-statements)
