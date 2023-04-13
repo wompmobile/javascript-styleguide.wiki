@@ -7,7 +7,7 @@
 1. [[Destructuring]]
 1. [[Strings]]
 1. [[Functions]]
-1. [Arrow Functions](#arrow-functions)
+1. [Arrow Functions](ArrowFunctions)
 1. [Classes & Constructors](#classes--constructors)
 1. [Modules](#modules)
 1. [Iterators and Generators](#iterators-and-generators)
