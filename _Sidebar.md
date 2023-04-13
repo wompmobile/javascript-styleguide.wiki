@@ -3,7 +3,7 @@
 * [[Types]]
 * [[References]]
 * [[Objects]]
-* [Arrays](#arrays)
+* [[Arrays]]
 * [Destructuring](#destructuring)
 * [Strings](#strings)
 * [Functions](#functions)
