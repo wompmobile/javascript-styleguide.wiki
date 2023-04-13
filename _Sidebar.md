@@ -1,7 +1,7 @@
   # Table of Contents
 
   1. [[Types]]
-  1. [References](#references)
+  1. [[References]]
   1. [Objects](#objects)
   1. [Arrays](#arrays)
   1. [Destructuring](#destructuring)
