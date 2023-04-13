@@ -1,5 +1,7 @@
 <a name="hoisting--about"></a><a name="14.1"></a>
-[14.1](#hoisting--about) `var` declarations get hoisted to the top of their closest enclosing function scope, their assignment does not. `const` and `let` declarations are blessed with a new concept called [Temporal Dead Zones (TDZ)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let#temporal_dead_zone_tdz). It’s important to know why [typeof is no longer safe](https://web.archive.org/web/20200121061528/http://es-discourse.com/t/why-typeof-is-no-longer-safe/15).
+## [14.1](#hoisting--about) About
+
+`var` declarations get hoisted to the top of their closest enclosing function scope, their assignment does not. `const` and `let` declarations are blessed with a new concept called [Temporal Dead Zones (TDZ)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let#temporal_dead_zone_tdz). It’s important to know why [typeof is no longer safe](https://web.archive.org/web/20200121061528/http://es-discourse.com/t/why-typeof-is-no-longer-safe/15).
 
 ```javascript
 // we know this wouldn’t work (assuming there
@@ -35,7 +37,9 @@ function example() {
 ```
 
 <a name="hoisting--anon-expressions"></a><a name="14.2"></a>
-[14.2](#hoisting--anon-expressions) Anonymous function expressions hoist their variable name, but not the function assignment.
+## [14.2](#hoisting--anon-expressions) Anonymous Expressions
+
+Anonymous function expressions hoist their variable name, but not the function assignment.
 
 ```javascript
 function example() {
@@ -50,7 +54,9 @@ function example() {
 ```
 
 <a name="hoisting--named-expresions"></a><a name="hoisting--named-expressions"></a><a name="14.3"></a>
-[14.3](#hoisting--named-expressions) Named function expressions hoist the variable name, not the function name or the function body.
+## [14.3](#hoisting--named-expressions) Named Expressions
+
+Named function expressions hoist the variable name, not the function name or the function body.
 
 ```javascript
 function example() {
@@ -79,7 +85,9 @@ function example() {
 ```
 
 <a name="hoisting--declarations"></a><a name="14.4"></a>
-[14.4](#hoisting--declarations) Function declarations hoist their name and the function body.
+## [14.4](#hoisting--declarations) Declarations
+
+Function declarations hoist their name and the function body.
 
 ```javascript
 function example() {
