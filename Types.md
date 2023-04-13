@@ -1,5 +1,5 @@
 <a name="types--primitives"></a><a name="1.1"></a>
-[1.1](#types--primitives) ## **Primitives**:
+(#types--primitives) [1.1] ##**Primitives**
 When you access a primitive type you work directly on its value.
 
     - `string`
