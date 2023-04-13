@@ -6,7 +6,7 @@
 1. [[Arrays]]
 1. [[Destructuring]]
 1. [[Strings]]
-1. [Functions](#functions)
+1. [[Functions]]
 1. [Arrow Functions](#arrow-functions)
 1. [Classes & Constructors](#classes--constructors)
 1. [Modules](#modules)
