@@ -1,3 +1,5 @@
+  # Table of Contents
+
   1. [[Types]]
   1. [References](#references)
   1. [Objects](#objects)
