@@ -1,6 +1,6 @@
   1. [[Types]]
-  1. [References](#references)
-  1. [Objects](#objects)
+  1. [[References]]
+  1. [[Objects]]
   1. [Arrays](#arrays)
   1. [Destructuring](#destructuring)
   1. [Strings](#strings)
