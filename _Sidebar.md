@@ -9,8 +9,8 @@
 1. [[Functions]]
 1. [Arrow Functions](Arrow-Functions)
 1. [Classes & Constructors](Classes-&-Constructors)
-1. [Modules](#modules)
-1. [Iterators and Generators](#iterators-and-generators)
+1. [[Modules]]
+1. [[Iterators and Generators]](Iterators-and-Generators)
 1. [Properties](#properties)
 1. [Variables](#variables)
 1. [Hoisting](#hoisting)
