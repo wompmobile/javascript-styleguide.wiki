@@ -5,7 +5,7 @@
 1. [[Objects]]
 1. [[Arrays]]
 1. [[Destructuring]]
-1. [Strings](#strings)
+1. [[Strings]]
 1. [Functions](#functions)
 1. [Arrow Functions](#arrow-functions)
 1. [Classes & Constructors](#classes--constructors)
