@@ -8,7 +8,7 @@ Other Style Guides
   - [CSS-in-JavaScript](css-in-javascript/)
   - [CSS & Sass](https://github.com/airbnb/css)
 
-## Table of Contents
+# Table of Contents
 
   1. [Types](#types)
   1. [References](#references)
@@ -50,7 +50,7 @@ Other Style Guides
   1. [License](#license)
   1. [Amendments](#amendments)
 
-## Types
+# Types
 
   <a name="types--primitives"></a><a name="1.1"></a>
   - [1.1](#types--primitives) **Primitives**: When you access a primitive type you work directly on its value.
@@ -96,7 +96,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## References
+# References
 
   <a name="references--prefer-const"></a><a name="2.1"></a>
   - [2.1](#references--prefer-const) Use `const` for all of your references; avoid using `var`. eslint: [`prefer-const`](https://eslint.org/docs/rules/prefer-const), [`no-const-assign`](https://eslint.org/docs/rules/no-const-assign)
@@ -151,7 +151,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## Objects
+# Objects
 
   <a name="objects--no-new"></a><a name="3.1"></a>
   - [3.1](#objects--no-new) Use the literal syntax for object creation. eslint: [`no-new-object`](https://eslint.org/docs/rules/no-new-object)
@@ -327,7 +327,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## Arrays
+# Arrays
 
   <a name="arrays--literals"></a><a name="4.1"></a>
   - [4.1](#arrays--literals) Use the literal syntax for array creation. eslint: [`no-array-constructor`](https://eslint.org/docs/rules/no-array-constructor)
@@ -492,7 +492,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## Destructuring
+# Destructuring
 
   <a name="destructuring--object"></a><a name="5.1"></a>
   - [5.1](#destructuring--object) Use object destructuring when accessing and using multiple properties of an object. eslint: [`prefer-destructuring`](https://eslint.org/docs/rules/prefer-destructuring)
@@ -561,7 +561,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## Strings
+# Strings
 
   <a name="strings--quotes"></a><a name="6.1"></a>
   - [6.1](#strings--quotes) Use single quotes `''` for strings. eslint: [`quotes`](https://eslint.org/docs/rules/quotes)
@@ -644,7 +644,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## Functions
+# Functions
 
   <a name="functions--declarations"></a><a name="7.1"></a>
   - [7.1](#functions--declarations) Use named function expressions instead of function declarations. eslint: [`func-style`](https://eslint.org/docs/rules/func-style)
@@ -926,7 +926,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## Arrow Functions
+# Arrow Functions
 
   <a name="arrows--use-them"></a><a name="8.1"></a>
   - [8.1](#arrows--use-them) When you must use an anonymous function (as when passing an inline callback), use arrow function notation. eslint: [`prefer-arrow-callback`](https://eslint.org/docs/rules/prefer-arrow-callback), [`arrow-spacing`](https://eslint.org/docs/rules/arrow-spacing)
@@ -1092,7 +1092,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## Classes & Constructors
+# Classes & Constructors
 
   <a name="constructors--use-class"></a><a name="9.1"></a>
   - [9.1](#constructors--use-class) Always use `class`. Avoid manipulating `prototype` directly.
@@ -1290,7 +1290,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## Modules
+# Modules
 
   <a name="modules--use-them"></a><a name="10.1"></a>
   - [10.1](#modules--use-them) Always use modules (`import`/`export`) over a non-standard module system. You can always transpile to your preferred module system.
@@ -1462,7 +1462,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## Iterators and Generators
+# Iterators and Generators
 
   <a name="iterators--nope"></a><a name="11.1"></a>
   - [11.1](#iterators--nope) Don’t use iterators. Prefer JavaScript’s higher-order functions instead of loops like `for-in` or `for-of`. eslint: [`no-iterator`](https://eslint.org/docs/rules/no-iterator) [`no-restricted-syntax`](https://eslint.org/docs/rules/no-restricted-syntax)
@@ -1576,7 +1576,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## Properties
+# Properties
 
   <a name="properties--dot"></a><a name="12.1"></a>
   - [12.1](#properties--dot) Use dot notation when accessing properties. eslint: [`dot-notation`](https://eslint.org/docs/rules/dot-notation)
@@ -1623,7 +1623,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## Variables
+# Variables
 
   <a name="variables--const"></a><a name="13.1"></a>
   - [13.1](#variables--const) Always use `const` or `let` to declare variables. Not doing so will result in global variables. We want to avoid polluting the global namespace. Captain Planet warned us of that. eslint: [`no-undef`](https://eslint.org/docs/rules/no-undef) [`prefer-const`](https://eslint.org/docs/rules/prefer-const)
@@ -1856,7 +1856,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## Hoisting
+# Hoisting
 
   <a name="hoisting--about"></a><a name="14.1"></a>
   - [14.1](#hoisting--about) `var` declarations get hoisted to the top of their closest enclosing function scope, their assignment does not. `const` and `let` declarations are blessed with a new concept called [Temporal Dead Zones (TDZ)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let#temporal_dead_zone_tdz). It’s important to know why [typeof is no longer safe](https://web.archive.org/web/20200121061528/http://es-discourse.com/t/why-typeof-is-no-longer-safe/15).
@@ -1955,7 +1955,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## Comparison Operators & Equality
+# Comparison Operators & Equality
 
   <a name="comparison--eqeqeq"></a><a name="15.1"></a>
   - [15.1](#comparison--eqeqeq) Use `===` and `!==` over `==` and `!=`. eslint: [`eqeqeq`](https://eslint.org/docs/rules/eqeqeq)
@@ -2140,7 +2140,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## Blocks
+# Blocks
 
   <a name="blocks--braces"></a><a name="16.1"></a>
   - [16.1](#blocks--braces) Use braces with all multiline blocks. eslint: [`nonblock-statement-body-position`](https://eslint.org/docs/rules/nonblock-statement-body-position)
@@ -2256,7 +2256,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## Control Statements
+# Control Statements
 
   <a name="control-statements"></a>
   - [17.1](#control-statements) In case your control statement (`if`, `while` etc.) gets too long or exceeds the maximum line length, each (grouped) condition could be put into a new line. The logical operator should begin the line.
@@ -2327,7 +2327,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## Comments
+# Comments
 
   <a name="comments--multiline"></a><a name="17.1"></a>
   - [18.1](#comments--multiline) Use `/** ... */` for multiline comments.
@@ -2468,7 +2468,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## Whitespace
+# Whitespace
 
   <a name="whitespace--spaces"></a><a name="18.1"></a>
   - [19.1](#whitespace--spaces) Use soft tabs (space character) set to 2 spaces. eslint: [`indent`](https://eslint.org/docs/rules/indent)
@@ -2968,7 +2968,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## Commas
+# Commas
 
   <a name="commas--leading-trailing"></a><a name="19.1"></a>
   - [20.1](#commas--leading-trailing) Leading commas: **Nope.** eslint: [`comma-style`](https://eslint.org/docs/rules/comma-style)
@@ -3103,7 +3103,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## Semicolons
+# Semicolons
 
   <a name="semicolons--required"></a><a name="20.1"></a>
   - [21.1](#semicolons--required) **Yup.** eslint: [`semi`](https://eslint.org/docs/rules/semi)
@@ -3153,7 +3153,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## Type Casting & Coercion
+# Type Casting & Coercion
 
   <a name="coercion--explicit"></a><a name="21.1"></a>
   - [22.1](#coercion--explicit) Perform type coercion at the beginning of the statement.
@@ -3244,7 +3244,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## Naming Conventions
+# Naming Conventions
 
   <a name="naming--descriptive"></a><a name="22.1"></a>
   - [23.1](#naming--descriptive) Avoid single letter names. Be descriptive with your naming. eslint: [`id-length`](https://eslint.org/docs/rules/id-length)
@@ -3483,7 +3483,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## Accessors
+# Accessors
 
   <a name="accessors--not-required"></a><a name="23.1"></a>
   - [24.1](#accessors--not-required) Accessor functions for properties are not required.
@@ -3552,7 +3552,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## Events
+# Events
 
   <a name="events--hash"></a><a name="24.1"></a>
   - [25.1](#events--hash) When attaching data payloads to events (whether DOM events or something more proprietary like Backbone events), pass an object literal (also known as a "hash") instead of a raw value. This allows a subsequent contributor to add more data to the event payload without finding and updating every handler for the event. For example, instead of:
@@ -3583,7 +3583,7 @@ Other Style Guides
 
   **[⬆ back to top](#table-of-contents)**
 
-## jQuery
+# jQuery
 
   <a name="jquery--dollar-prefix"></a><a name="25.1"></a>
   - [26.1](#jquery--dollar-prefix) Prefix jQuery object variables with a `$`.
@@ -3652,7 +3652,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## ECMAScript 5 Compatibility
+# ECMAScript 5 Compatibility
 
   <a name="es5-compat--kangax"></a><a name="26.1"></a>
   - [27.1](#es5-compat--kangax) Refer to [Kangax](https://twitter.com/kangax/)’s ES5 [compatibility table](https://kangax.github.io/es5-compat-table/).
@@ -3660,7 +3660,7 @@ Other Style Guides
 **[⬆ back to top](#table-of-contents)**
 
 <a name="ecmascript-6-styles"></a>
-## ECMAScript 6+ (ES 2015+) Styles
+# ECMAScript 6+ (ES 2015+) Styles
 
   <a name="es6-styles"></a><a name="27.1"></a>
   - [28.1](#es6-styles) This is a collection of links to the various ES6+ features.
@@ -3687,7 +3687,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## Standard Library
+# Standard Library
 
   The [Standard Library](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects)
   contains utilities that are functionally broken but remain for legacy reasons.
@@ -3727,7 +3727,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## Testing
+# Testing
 
   <a name="testing--yup"></a><a name="28.1"></a>
   - [30.1](#testing--yup) **Yup.**
@@ -3749,7 +3749,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## Performance
+# Performance
 
   - [On Layout & Web Performance](https://www.kellegous.com/j/2013/01/26/layout-performance/)
   - [String vs Array Concat](https://web.archive.org/web/20200414200857/https://jsperf.com/string-vs-array-concat/2)
@@ -3763,7 +3763,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## Resources
+# Resources
 
 **Learning ES6+**
 
@@ -3845,7 +3845,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## In the Wild
+# In the Wild
 
   This is a list of organizations that are using this style guide. Send us a pull request and we'll add you to the list.
 
@@ -3941,7 +3941,7 @@ Other Style Guides
 
 **[⬆ back to top](#table-of-contents)**
 
-## Translation
+# Translation
 
   This style guide is also available in other languages:
 
@@ -3962,19 +3962,19 @@ Other Style Guides
   - ![ua](https://raw.githubusercontent.com/gosquared/flags/master/flags/flags/shiny/24/Ukraine.png) **Ukrainian**: [ivanzusko/javascript](https://github.com/ivanzusko/javascript)
   - ![vn](https://raw.githubusercontent.com/gosquared/flags/master/flags/flags/shiny/24/Vietnam.png) **Vietnam**: [dangkyokhoang/javascript-style-guide](https://github.com/dangkyokhoang/javascript-style-guide)
 
-## The JavaScript Style Guide Guide
+# The JavaScript Style Guide Guide
 
   - [Reference](https://github.com/airbnb/javascript/wiki/The-JavaScript-Style-Guide-Guide)
 
-## Chat With Us About JavaScript
+# Chat With Us About JavaScript
 
   - Find us on [gitter](https://gitter.im/airbnb/javascript).
 
-## Contributors
+# Contributors
 
   - [View Contributors](https://github.com/airbnb/javascript/graphs/contributors)
 
-## License
+# License
 
 (The MIT License)
 
@@ -4001,7 +4001,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 **[⬆ back to top](#table-of-contents)**
 
-## Amendments
+# Amendments
 
 We encourage you to fork this guide and change the rules to fit your team’s style guide. Below, you may list some amendments to the style guide. This allows you to periodically update your style guide without having to deal with merge conflicts.
 
